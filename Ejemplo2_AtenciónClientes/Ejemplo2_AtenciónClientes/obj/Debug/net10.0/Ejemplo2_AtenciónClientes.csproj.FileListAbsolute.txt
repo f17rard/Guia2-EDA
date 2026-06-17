@@ -1,0 +1,14 @@
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\bin\Debug\net10.0\Ejemplo2_AtenciónClientes.exe
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\bin\Debug\net10.0\Ejemplo2_AtenciónClientes.deps.json
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\bin\Debug\net10.0\Ejemplo2_AtenciónClientes.runtimeconfig.json
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\bin\Debug\net10.0\Ejemplo2_AtenciónClientes.dll
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\bin\Debug\net10.0\Ejemplo2_AtenciónClientes.pdb
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\Ejemplo2_AtenciónClientes.GeneratedMSBuildEditorConfig.editorconfig
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\Ejemplo2_AtenciónClientes.AssemblyInfoInputs.cache
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\Ejemplo2_AtenciónClientes.AssemblyInfo.cs
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\Ejemplo2_AtenciónClientes.csproj.CoreCompileInputs.cache
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\Ejemplo2_AtenciónClientes.dll
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\refint\Ejemplo2_AtenciónClientes.dll
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\Ejemplo2_AtenciónClientes.pdb
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\Ejemplo2_AtenciónClientes.genruntimeconfig.cache
+E:\aprendizaje\Ejemplo2_AtenciónClientes\Ejemplo2_AtenciónClientes\obj\Debug\net10.0\ref\Ejemplo2_AtenciónClientes.dll
