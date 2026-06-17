@@ -12,26 +12,28 @@ string[] expressions =
 
 foreach(string expr in expressions)
 {
-    string result = IsValid(expr) ? "Valida" : "Invalida";
+    string result = IsValidWithReport(expr) ? "Valida" : "Invalida";
     Console.WriteLine($"\"{expr}\" -> {result}");
 }
 
 Console.ReadKey();
 
-static bool IsValid(string expression)
+static bool IsValidWithReport(string expression)
 {
     CharStack stack = new CharStack();
 
+    int Index = 0;
     foreach (char c in expression)
     {
         if(c == '(' || c == '{')
         {
             stack.Push(c);
+            Index++;
         }
         else if(c == ')')
         {
             Char? eltope = stack.Peek();
-            if(eltope == null || eltope == ')')
+            if (eltope == null || eltope == ')')
             {
                 return false;
             } else if(eltope == '(')
@@ -51,6 +53,7 @@ static bool IsValid(string expression)
                 return false;
             }
         }
+        Index++;
     }
     return stack.IsEmpty;
 }

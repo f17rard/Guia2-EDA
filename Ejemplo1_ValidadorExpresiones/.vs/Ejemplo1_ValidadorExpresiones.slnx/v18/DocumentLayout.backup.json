@@ -1,18 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\aprendizaje\\Ejemplo1_ValidadorExpresiones\\",
+  "WorkspaceRootPath": "H:\\Documentos\\GitHub\\Guia2-EDA\\Ejemplo1_ValidadorExpresiones\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E2F7677F-D1E3-4A90-B2BA-D8A6F38E89B3}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|e:\\aprendizaje\\ejemplo1_validadorexpresiones\\ejemplo1_validadorexpresiones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E2F7677F-D1E3-4A90-B2BA-D8A6F38E89B3}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|solutionrelative:ejemplo1_validadorexpresiones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6E150A27-28E8-BFE0-5400-7CC332FDB3F8}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|h:\\documentos\\github\\guia2-eda\\ejemplo1_validadorexpresiones\\ejemplo1_validadorexpresiones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E150A27-28E8-BFE0-5400-7CC332FDB3F8}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|solutionrelative:ejemplo1_validadorexpresiones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E2F7677F-D1E3-4A90-B2BA-D8A6F38E89B3}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|e:\\aprendizaje\\ejemplo1_validadorexpresiones\\ejemplo1_validadorexpresiones\\charstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E2F7677F-D1E3-4A90-B2BA-D8A6F38E89B3}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|solutionrelative:ejemplo1_validadorexpresiones\\charstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6E150A27-28E8-BFE0-5400-7CC332FDB3F8}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|h:\\documentos\\github\\guia2-eda\\ejemplo1_validadorexpresiones\\ejemplo1_validadorexpresiones\\charstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E150A27-28E8-BFE0-5400-7CC332FDB3F8}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|solutionrelative:ejemplo1_validadorexpresiones\\charstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E2F7677F-D1E3-4A90-B2BA-D8A6F38E89B3}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|e:\\aprendizaje\\ejemplo1_validadorexpresiones\\ejemplo1_validadorexpresiones\\stacknode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E2F7677F-D1E3-4A90-B2BA-D8A6F38E89B3}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|solutionrelative:ejemplo1_validadorexpresiones\\stacknode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6E150A27-28E8-BFE0-5400-7CC332FDB3F8}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|h:\\documentos\\github\\guia2-eda\\ejemplo1_validadorexpresiones\\ejemplo1_validadorexpresiones\\stacknode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E150A27-28E8-BFE0-5400-7CC332FDB3F8}|Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones.csproj|solutionrelative:ejemplo1_validadorexpresiones\\stacknode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -32,11 +32,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\aprendizaje\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\Program.cs",
+              "DocumentMoniker": "H:\\Documentos\\GitHub\\Guia2-EDA\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\Program.cs",
               "RelativeDocumentMoniker": "Ejemplo1_ValidadorExpresiones\\Program.cs",
-              "ToolTip": "E:\\aprendizaje\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\Program.cs",
+              "ToolTip": "H:\\Documentos\\GitHub\\Guia2-EDA\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\Program.cs",
               "RelativeToolTip": "Ejemplo1_ValidadorExpresiones\\Program.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAAwDYAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAwBYAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-16T21:06:25.08Z",
               "EditorCaption": ""
@@ -45,11 +45,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "CharStack.cs",
-              "DocumentMoniker": "E:\\aprendizaje\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\CharStack.cs",
+              "DocumentMoniker": "H:\\Documentos\\GitHub\\Guia2-EDA\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\CharStack.cs",
               "RelativeDocumentMoniker": "Ejemplo1_ValidadorExpresiones\\CharStack.cs",
-              "ToolTip": "E:\\aprendizaje\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\CharStack.cs",
+              "ToolTip": "H:\\Documentos\\GitHub\\Guia2-EDA\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\CharStack.cs",
               "RelativeToolTip": "Ejemplo1_ValidadorExpresiones\\CharStack.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAkwCMAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-16T22:20:13.049Z",
               "EditorCaption": ""
@@ -58,14 +58,13 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "StackNode.cs",
-              "DocumentMoniker": "E:\\aprendizaje\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\StackNode.cs",
+              "DocumentMoniker": "H:\\Documentos\\GitHub\\Guia2-EDA\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\StackNode.cs",
               "RelativeDocumentMoniker": "Ejemplo1_ValidadorExpresiones\\StackNode.cs",
-              "ToolTip": "E:\\aprendizaje\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\StackNode.cs",
+              "ToolTip": "H:\\Documentos\\GitHub\\Guia2-EDA\\Ejemplo1_ValidadorExpresiones\\Ejemplo1_ValidadorExpresiones\\StackNode.cs",
               "RelativeToolTip": "Ejemplo1_ValidadorExpresiones\\StackNode.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T22:19:36.28Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-16T22:19:36.28Z"
             }
           ]
         },
