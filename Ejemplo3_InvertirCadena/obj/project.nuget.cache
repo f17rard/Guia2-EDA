@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TbxWPwa7nhY=",
+  "success": true,
+  "projectFilePath": "/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/Ejemplo3_InvertirCadena.csproj",
+  "expectedPackageFiles": [
+    "/home/marcus/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.8/microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

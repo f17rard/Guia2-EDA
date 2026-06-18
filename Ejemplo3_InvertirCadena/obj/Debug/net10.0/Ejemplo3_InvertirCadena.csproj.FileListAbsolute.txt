@@ -1,0 +1,15 @@
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/bin/Debug/net10.0/Ejemplo3_InvertirCadena
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/bin/Debug/net10.0/Ejemplo3_InvertirCadena.deps.json
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/bin/Debug/net10.0/Ejemplo3_InvertirCadena.runtimeconfig.json
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/bin/Debug/net10.0/Ejemplo3_InvertirCadena.dll
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/bin/Debug/net10.0/Ejemplo3_InvertirCadena.pdb
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/Ejemplo3_InvertirCadena.GeneratedMSBuildEditorConfig.editorconfig
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/Ejemplo3_InvertirCadena.AssemblyInfoInputs.cache
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/Ejemplo3_InvertirCadena.AssemblyInfo.cs
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/Ejemplo3_InvertirCadena.csproj.CoreCompileInputs.cache
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/Ejemplo3_InvertirCadena.sourcelink.json
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/Ejemplo3_InvertirCadena.dll
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/refint/Ejemplo3_InvertirCadena.dll
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/Ejemplo3_InvertirCadena.pdb
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/Ejemplo3_InvertirCadena.genruntimeconfig.cache
+/home/marcus/Documentos/GitHub/Guia2-EDA/Ejemplo3_InvertirCadena/obj/Debug/net10.0/ref/Ejemplo3_InvertirCadena.dll

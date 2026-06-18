@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Ejemplo3_InvertirCadena/1.0.0": {
+        "runtime": {
+          "Ejemplo3_InvertirCadena.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ejemplo3_InvertirCadena/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
